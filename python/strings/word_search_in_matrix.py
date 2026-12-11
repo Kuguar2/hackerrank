@@ -1,9 +1,12 @@
 """
+
 PROBLEM:
+
 Given a matrix of letters and a target string, check if the string appears
 in any row or column (written forwards or backwards).
 
 EXAMPLE:
+
 Sample Input 1:
 4 4
 abc
@@ -25,6 +28,7 @@ tyui
 
 Sample Output 2:
 YES
+
 """
 
 def find_word_in_matrix() -> None:
