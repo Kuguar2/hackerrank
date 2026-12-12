@@ -8,6 +8,7 @@ in any row or column (written forwards or backwards).
 EXAMPLE:
 
 Sample Input 1:
+
 4 4
 abc
 abcr
@@ -16,9 +17,11 @@ zxcv
 tyui
 
 Sample Output 1:
+
 YES
 
 Sample Input 2:
+
 4 4
 abc
 qcba
@@ -27,6 +30,7 @@ zxcv
 tyui
 
 Sample Output 2:
+
 YES
 
 """
