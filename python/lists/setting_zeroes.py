@@ -22,27 +22,32 @@ Sample Output
 
 """
 
-N,M = map(int,input().split())
+def setting_zeroes() -> None:
 
-matrix = [list(map(int,input().split())) for _ in range(N)]
-zero_row = [False] * N
-zero_col = [False] * M
+    N,M = map(int,input().split())
 
-#record which rows and columns contain at least one zero
-for i in range(N):
-    for j in range(M):
-        if matrix[i][j] == 0:
-            zero_row[i] = True
-            zero_col[j] = True
+    matrix = [list(map(int,input().split())) for _ in range(N)]
+    zero_row = [False] * N
+    zero_col = [False] * M
 
-#set marked rows and columns to zero
-for i in range(N):
-    if zero_row[i]:
-        matrix[i] = [0] * M
-    else:
+    #record which rows and columns contain at least one zero
+    for i in range(N):
         for j in range(M):
-            if zero_col[j]:
-                matrix[i][j] = 0
-                
-for row in matrix:
-    print(*row)
+            if matrix[i][j] == 0:
+                zero_row[i] = True
+                zero_col[j] = True
+
+    #set marked rows and columns to zero
+    for i in range(N):
+        if zero_row[i]:
+            matrix[i] = [0] * M
+        else:
+            for j in range(M):
+                if zero_col[j]:
+                    matrix[i][j] = 0
+                    
+    for row in matrix:
+        print(*row)
+
+if __name__ == "__main__":
+    setting_zeroes()
