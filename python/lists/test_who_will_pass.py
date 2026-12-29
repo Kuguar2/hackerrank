@@ -4,7 +4,7 @@ PROBLEM:
 
 we are given a n x n matrix with integers. an integer at position [i,j] represents knowledge level of a student.
 the student can pass the exam if his knowledge level is >= 3 or an average level of knowledge of students around him is >= 3.
-we have to determine which students will pass so our output is the matrix with values 0 and 1 where 1 means pased and 0 not passed
+we have to determine which students will pass so our output is the matrix with values 0 and 1 where 1 means passed and 0 not passed
 
 EXAMPLE:
 
